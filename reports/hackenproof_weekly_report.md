@@ -1,6 +1,6 @@
 # Weekly HackenProof Watch
 
-Generated: 2026-12-01T03:42:52.698551+00:00
+Generated: 2026-12-07T13:13:20.146732+00:00
 
 ## Shortlist (scored)
 
